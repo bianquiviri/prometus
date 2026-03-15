@@ -1,0 +1,20 @@
+# --- Configuración General ---
+ADMIN_PASSWORD=mi_password_ultra_seguro_123
+
+# --- Configuración MySQL ---
+# Formato: usuario:password@(host:puerto)/
+MYSQL_USER=exporter
+MYSQL_PASS=password_mysql_seguro
+MYSQL_HOST=mysql_db_container
+MYSQL_PORT=3306
+
+# --- Configuración PostgreSQL ---
+# Formato: postgresql://usuario:password@host:puerto/base_de_datos
+POSTGRES_USER=exporter
+POSTGRES_PASS=password_pg_seguro
+POSTGRES_HOST=postgres_db_container
+POSTGRES_PORT=5432
+POSTGRES_DB=postgres
+
+# --- Slack Webhook ---
+SLACK_WEBHOOK_URL=https://hooks.slack.com/services/T000/B000/XXXX

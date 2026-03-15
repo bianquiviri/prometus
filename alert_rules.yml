@@ -1,0 +1,10 @@
+groups:
+- name: example
+  rules:
+  - alert: HighCpuUsage
+    expr: node_cpu_seconds_total{mode="idle"} < 0.1
+    for: 5m
+    labels:
+      severity: warning
+    annotations:
+      summary: "High CPU usage on {{ $labels.instance }}"
